@@ -1,0 +1,35 @@
+# Composer dependencies
+/vendor/
+
+# Environment & Config (sensitive data)
+.env
+*.env
+koneksi.php
+
+# Logs
+*.log
+autoarchive.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & Editor
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Cache
+*.cache
+
+# Alert status (runtime generated)
+alert_status.txt
